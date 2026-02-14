@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Itens de Solução/" />
+  <Project Path="conversor-carreira-br-pt/conversor-carreira-br-pt.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
